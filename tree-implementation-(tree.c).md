@@ -1,5 +1,5 @@
 ## typedef struct tnode (TREE)
-TREE represents an expression tree. Each TREE can either be a leaf node (which holds a number)or a non-leaf node (which holds an operator).
+_TREE_ represents an expression tree. Each _TREE_ can either be a leaf node (which holds a number)or a non-leaf node (which holds an operator).
 
  
 ## Methods 
