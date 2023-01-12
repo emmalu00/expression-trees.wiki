@@ -1,9 +1,9 @@
 ## Associated Structs
 
-### **NODE**
+### typedef struct snode (NODE)
 _NODE_ represents a node in a stack. The data field is type _TREE_ (defined in tree.h).
 
-### **STACK**
+### typedef struct STACK
 _STACK_ represents a stack of type _TREE_. top is the first _NODE_.
 
 ## Methods 
