@@ -26,7 +26,7 @@ A postorder traversal is done by:
 We can similar to an inorder traversal by putting the “visit/print the data for the current tree” in between the two recursive calls. A preorder traversal can be done by putting the “visit/print the data for the current tree” before the two recursive calls.
 
 ## Program Description
-This is a program in C that gets a postfix expression from the user along with the user’s choice on whether to convert to prefix or infix. The program then builds an expression tree representing the expression and uses that expression tree to complete the desired conversion. It also prints the evaluation of the original expression (by using the expression tree).
+This is a program in C that gets a postfix expression from the user along with the user’s choice on whether to convert to prefix or infix. The program then builds an expression tree representing the expression and uses that expression tree to complete the desired conversion. It also prints the evaluation of the original expression (by using the expression tree). _**All of the main logic in the program is done in project4.c**_
 
 ## Running the Program
 The program compiles through the command line with the following statement: 
