@@ -1,5 +1,8 @@
+## About
 This program gets a postfix expression from the user along with the user’s choice on whether to convert to prefix or infix. The program then builds an expression tree representing the expression and uses that expression tree to complete the desired conversion. It also prints the evaluation of the original expression (by using the expression tree). 
 
+
+## Running the Program
 The program must be compiled through the command line with the following statement: 
 
 `make`
