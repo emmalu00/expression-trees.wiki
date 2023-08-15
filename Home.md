@@ -3,7 +3,8 @@ This program gets a postfix expression from the user along with the user’s cho
 
 
 ## Running the Program
-It is recommended to clone this repository to your local machine through VS Code.
+_It is recommended to clone this repository to your local machine through VS Code._
+
 The program must be compiled through the command line with the following statement: 
 
 `make`
